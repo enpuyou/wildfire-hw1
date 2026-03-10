@@ -1,0 +1,24 @@
+{
+  "dataset_name": "FPA FOD Wildfires (Kaggle)",
+  "source": "https://www.kaggle.com/datasets/rtatman/188-million-us-wildfires",
+  "rows_used": 20000,
+  "num_features": 8,
+  "numeric_features": [
+    "FIRE_YEAR",
+    "DISCOVERY_DOY",
+    "DISCOVERY_HOUR",
+    "LATITUDE",
+    "LONGITUDE"
+  ],
+  "categorical_features": [
+    "STAT_CAUSE_DESCR",
+    "OWNER_DESCR",
+    "STATE"
+  ],
+  "target": "IS_LARGE_FIRE",
+  "target_definition": "1 if FIRE_SIZE_CLASS in [D, E, F, G], else 0",
+  "class_balance": {
+    "0": 0.97195,
+    "1": 0.02805
+  }
+}

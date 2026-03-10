@@ -1,0 +1,13 @@
+{
+  "target_distribution.png": "Large fires are the minority class, so we use F1 and AUC as key evaluation metrics and class balancing during training.",
+  "viz_fire_size_log_hist.png": "Fire size is highly right-skewed: most events are small, while a limited number of very large fires drive the upper tail. This confirms the need for robust classification thresholds and imbalance-aware metrics.",
+  "viz_cause_vs_target.png": "Large-fire incidence differs substantially by ignition cause, indicating that cause categories add predictive signal. These differences suggest operational prevention and response strategies can be targeted by likely cause type.",
+  "viz_state_vs_target.png": "Large-fire rates vary across high-volume states, supporting location-aware modeling. Geographic heterogeneity likely reflects climate, vegetation, policy, and suppression resource differences.",
+  "viz_doy_boxplot.png": "Seasonality contributes to fire risk: the distribution of discovery day differs between large and non-large fires. This temporal separation indicates calendar effects should be included in production scoring.",
+  "correlation_heatmap.png": "The strongest pairwise relationships are between spatial coordinates and fire size-related variation. Correlation levels are moderate overall, which supports using nonlinear models in addition to linear baselines.",
+  "model_f1_comparison.png": "The F1 comparison highlights the best balance between precision and recall for large-fire detection. Tree ensembles generally outperform linear baselines due to nonlinear interactions in geospatial and cause features.",
+  "roc_all_models.png": "ROC curves show discrimination quality across all thresholds, with larger AUC indicating stronger ranking ability. The top-performing ensemble model is selected for explainability and decision-support insights.",
+  "shap_summary_beeswarm.png": "The SHAP beeswarm plot shows both global feature importance and direction: positive SHAP values increase predicted large-fire risk. This helps identify which operational and environmental factors push events into higher-risk territory.",
+  "shap_summary_bar.png": "The mean absolute SHAP bar chart ranks the strongest drivers of the model's predictions. These ranked factors provide a practical shortlist for monitoring and policy prioritization.",
+  "shap_waterfall_example.png": "The waterfall view decomposes a single prediction into feature-level contributions, from base rate to final probability. This supports transparent, case-by-case explanation for stakeholders and incident planners."
+}

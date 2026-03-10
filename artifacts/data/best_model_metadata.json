@@ -1,0 +1,7 @@
+{
+  "best_overall_model": "LightGBM",
+  "best_tree_model": "LightGBM",
+  "target_positive_rate": 0.02805,
+  "train_rows": 14000,
+  "test_rows": 6000
+}

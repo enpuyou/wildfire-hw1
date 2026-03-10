@@ -1,0 +1,113 @@
+{
+  "numeric_defaults": {
+    "FIRE_YEAR": 2004.0,
+    "DISCOVERY_DOY": 163.0,
+    "DISCOVERY_HOUR": 14.908333333333333,
+    "LATITUDE": 35.43987222,
+    "LONGITUDE": -91.709519995
+  },
+  "categorical_defaults": {
+    "STAT_CAUSE_DESCR": "Debris Burning",
+    "OWNER_DESCR": "MISSING/NOT SPECIFIED",
+    "STATE": "CA"
+  },
+  "category_options": {
+    "STAT_CAUSE_DESCR": [
+      "Arson",
+      "Campfire",
+      "Children",
+      "Debris Burning",
+      "Equipment Use",
+      "Fireworks",
+      "Lightning",
+      "Miscellaneous",
+      "Missing/Undefined",
+      "Powerline",
+      "Railroad",
+      "Smoking",
+      "Structure"
+    ],
+    "OWNER_DESCR": [
+      "BIA",
+      "BLM",
+      "BOR",
+      "COUNTY",
+      "FOREIGN",
+      "FWS",
+      "MISSING/NOT SPECIFIED",
+      "MUNICIPAL/LOCAL",
+      "NPS",
+      "OTHER FEDERAL",
+      "PRIVATE",
+      "STATE",
+      "STATE OR PRIVATE",
+      "TRIBAL",
+      "UNDEFINED FEDERAL",
+      "USFS"
+    ],
+    "STATE": [
+      "AK",
+      "AL",
+      "AR",
+      "AZ",
+      "CA",
+      "CO",
+      "FL",
+      "GA",
+      "HI",
+      "ID",
+      "KS",
+      "KY",
+      "LA",
+      "ME",
+      "MI",
+      "MN",
+      "MO",
+      "MS",
+      "MT",
+      "NC",
+      "ND",
+      "NE",
+      "NJ",
+      "NM",
+      "NV",
+      "NY",
+      "OK",
+      "OR",
+      "PA",
+      "PR",
+      "SC",
+      "SD",
+      "TN",
+      "TX",
+      "UT",
+      "VA",
+      "WA",
+      "WI",
+      "WV",
+      "WY"
+    ]
+  },
+  "numeric_ranges": {
+    "FIRE_YEAR": {
+      "min": 1992.0,
+      "max": 2015.0
+    },
+    "DISCOVERY_DOY": {
+      "min": 7.0,
+      "max": 358.0
+    },
+    "DISCOVERY_HOUR": {
+      "min": 0.9783333333333336,
+      "max": 23.0
+    },
+    "LATITUDE": {
+      "min": 18.30083002,
+      "max": 48.8030830531
+    },
+    "LONGITUDE": {
+      "min": -149.179971,
+      "max": -67.000259
+    }
+  }
+}

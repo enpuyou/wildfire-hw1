@@ -1,0 +1,66 @@
+{
+  "top_features": [
+    {
+      "feature": "numeric__LONGITUDE",
+      "mean_abs_shap": 0.8456376733393179,
+      "mean_signed_shap": -0.045472869509441655,
+      "direction": "decreases risk"
+    },
+    {
+      "feature": "numeric__LATITUDE",
+      "mean_abs_shap": 0.2846852199054984,
+      "mean_signed_shap": -0.03635413323197513,
+      "direction": "decreases risk"
+    },
+    {
+      "feature": "numeric__DISCOVERY_DOY",
+      "mean_abs_shap": 0.20638151678682803,
+      "mean_signed_shap": -0.02967785611337694,
+      "direction": "decreases risk"
+    },
+    {
+      "feature": "numeric__DISCOVERY_HOUR",
+      "mean_abs_shap": 0.1929406556363687,
+      "mean_signed_shap": 0.03774505585348102,
+      "direction": "increases risk"
+    },
+    {
+      "feature": "categorical__STAT_CAUSE_DESCR_Debris Burning",
+      "mean_abs_shap": 0.164486900830287,
+      "mean_signed_shap": -0.005407890254987287,
+      "direction": "decreases risk"
+    },
+    {
+      "feature": "numeric__FIRE_YEAR",
+      "mean_abs_shap": 0.13783977017954457,
+      "mean_signed_shap": -0.015270355867737664,
+      "direction": "decreases risk"
+    },
+    {
+      "feature": "categorical__STAT_CAUSE_DESCR_Miscellaneous",
+      "mean_abs_shap": 0.11097760179968329,
+      "mean_signed_shap": -0.005947043407934255,
+      "direction": "decreases risk"
+    },
+    {
+      "feature": "categorical__STATE_NC",
+      "mean_abs_shap": 0.07951177466751667,
+      "mean_signed_shap": 0.006985680108341615,
+      "direction": "increases risk"
+    },
+    {
+      "feature": "categorical__STAT_CAUSE_DESCR_Lightning",
+      "mean_abs_shap": 0.07678931085852664,
+      "mean_signed_shap": 0.012123212180451943,
+      "direction": "increases risk"
+    },
+    {
+      "feature": "categorical__STAT_CAUSE_DESCR_Arson",
+      "mean_abs_shap": 0.07538540152701192,
+      "mean_signed_shap": -0.018488724166207223,
+      "direction": "decreases risk"
+    }
+  ],
+  "waterfall_example_index": 5398,
+  "waterfall_example_probability": 0.9576344279407667
+}

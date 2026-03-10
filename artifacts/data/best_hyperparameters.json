@@ -1,0 +1,21 @@
+{
+  "Logistic Regression": {},
+  "Decision Tree": {
+    "model__max_depth": 10,
+    "model__min_samples_leaf": 5
+  },
+  "Random Forest": {
+    "model__max_depth": 8,
+    "model__n_estimators": 100
+  },
+  "LightGBM": {
+    "model__learning_rate": 0.1,
+    "model__max_depth": 5,
+    "model__n_estimators": 100
+  },
+  "Neural Network (MLP)": {
+    "epochs": 20,
+    "batch_size": 256,
+    "lr": 0.001
+  }
+}

@@ -1,0 +1,29 @@
+[tool.poetry]
+name = "wildfire-hw1"
+version = "0.1.0"
+description = "End-to-end wildfire modeling and Streamlit deployment for MSIS 522"
+authors = ["Student <student@example.com>"]
+readme = "README.md"
+packages = [{ include = "wildfire_hw1", from = "src" }]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.13"
+pandas = "^2.2.3"
+numpy = "^1.26.4"
+scikit-learn = "^1.5.2"
+matplotlib = "^3.9.2"
+seaborn = "^0.13.2"
+streamlit = "^1.40.2"
+joblib = "^1.4.2"
+shap = "^0.46.0"
+lightgbm = "^4.5.0"
+torch = "2.2.2"
+numba = "0.60.0"
+llvmlite = "0.43.0"
+
+[tool.poetry.group.dev.dependencies]
+ipykernel = "^6.29.5"
+
+[build-system]
+requires = ["poetry-core>=1.9.0"]
+build-backend = "poetry.core.masonry.api"
