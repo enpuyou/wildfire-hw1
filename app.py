@@ -2,8 +2,12 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
-
+import os
 import joblib
+
+os.environ["OMP_NUM_THREADS"] = "1"
+import matplotlib
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
 import shap
